@@ -18,15 +18,15 @@ Acreditamos que o protótipo gerado servirá também como contribuição ao proj
 | Nome 	| Função 	| Email 	|
 |----------------------	|----------------------	|---------------------------------	|
 | Diego Cunha 	| Gerente 	| diego.cunha@camara.leg.br 	|
-| Walternor Brandão 	| Diretor do LABHacker 	| walternor.brandao@camara.leg.br 	|
 | Erivânio Vasconselos 	| Desevolvedor 	| erivanio.souza@camara.leg.br 	|
 | Inara Régia 	| Designer 	| inara.magalhaes@camara.leg.br 	|
 | João Paulo 	| Desenvolvedor 	| joaopaulo.soares@camara.leg.br 	|
 | Pedro Brandão 	| Gerente 	| pedro.brandao@camara.leg.br 	|
 | Teógenes Moura 	| Desenvolvedor 	| teogenes.moura@camara.leg.br 	|
 | Thiago Nogueira 	| Desenvolvedor 	| thiago.nogueira@camara.leg.br 	|
+| Walternor Brandão 	| Diretor do LABHacker 	| walternor.brandao@camara.leg.br 	|
 
 
 ## Quer saber mais sobre o andamento do projeto?
-* [Reuniões](www.google.com.br)
-* [Hangouts](www.google.com.br)
+* [Reuniões](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%B5es)
+* [Hangouts](#)
