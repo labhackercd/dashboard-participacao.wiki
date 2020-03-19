@@ -3,3 +3,4 @@ Está a página contém todas as reuniões que aconteceram durante o teletrabalh
 
 # Reuniões
 * [Reunião 01 - 18/03/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-1)
+* [Reunião 02 - 19/03/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-2)
