@@ -30,3 +30,4 @@ Acreditamos que o protótipo gerado servirá também como contribuição ao proj
 ## Quer saber mais sobre o andamento do projeto?
 * [Reuniões](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%B5es)
 * [Hangouts](#)
+* [Alinhamento Dev](https://github.com/labhackercd/dashboard-participacao/wiki/Alinhamento-Desenvolvimento)
