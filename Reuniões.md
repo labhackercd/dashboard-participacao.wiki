@@ -10,14 +10,14 @@ Está a página contém todas as reuniões que aconteceram durante o teletrabalh
 
 ## Semana 2
 * [Reunião 04 - 23/03/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-4)
-* [Reunião 05 - 24/03/2020](#)
-* [Reunião 06 - 25/03/2020](#)
-* [Reunião 07 - 26/03/2020](#)
-* [Reunião 08 - 27/03/2020](#)
+* [Reunião 05 - 24/03/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-5)
+* [Reunião 06 - 25/03/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-6)
+* [Reunião 07 - 26/03/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-7)
+* [Reunião 08 - 27/03/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-8)
 
 ## Semana 3
-* [Reunião 09 - 30/03/2020](#)
-* [Reunião 10 - 31/03/2020](#)
-* [Reunião 11 - 01/04/2020](#)
-* [Reunião 12 - 02/04/2020](#)
-* [Reunião 13 - 03/04/2020](#)
+* [Reunião 09 - 30/03/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-9)
+* [Reunião 10 - 31/03/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-10)
+* [Reunião 11 - 01/04/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-11)
+* [Reunião 12 - 02/04/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-12)
+* [Reunião 13 - 03/04/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Reuni%C3%A3o-13)
