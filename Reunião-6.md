@@ -6,7 +6,6 @@
 **Meio de comunicação:** Hangouts
 
 **Participantes:**
-* Diego Cunha
 * Erivânio Vasconselos
 * João Paulo
 * Pedro Brandão
