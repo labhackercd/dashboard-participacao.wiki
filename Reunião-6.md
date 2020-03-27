@@ -14,11 +14,11 @@
 * Walternor Brandão
 
 # Pontos Abordados
-1. Apresentação das tarefas que foram realizadas
-2. Apresentação das alternativas encontradas para os dados da Enquete 
-3. Explicação sobre novos gráficos que foram implementados
+1. Apresentação do bug de dois clicks do React com componentes filhos que não renderizavam corretamente
+2. Apresentação da forma de teste que será utilizada com os usuários
+3. Gráficos das ferramentas Enquetes e Analytics
 
 # Definições
-1. Implementar mais gráficos relacionados a enquete
-2. Definição da forma de apresentação do menu
-3. Realizar análises do Google Analytics por ferramenta
+1. Criação um documento com a proposta redigida para a realização dos testes com os usuários
+2. Terminar o layout da barra lateral para o protótipo de teste
+3. Disponibilização de um link para acesso dos gestores ao protótipo que será testado
