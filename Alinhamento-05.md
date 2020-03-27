@@ -22,5 +22,5 @@
 1. Entendimento da base de dados do Enquete em uma reunião com o Pedro Brandão
 2. Implementei gráfico dos dados do Enquete
 3. Realizei alterações nas tabelas do Wikilegis 
-4. Preenchi o relatório de alinhamento do desenvolvimento do dia 23/03/2020
-5. Preenchi a ata de reunião do dia 23/03/2020
+4. Preenchi o relatório de alinhamento do desenvolvimento do dia 24/03/2020
+5. Preenchi a ata de reunião do dia 24/03/2020
