@@ -6,7 +6,9 @@
 
 
 * ## João Paulo
-1. 
+1. Preenchi o relatório da reunião
+2. Participei de reuniões com o time dev.
+3. Implementei gráficos do e-democracia.
 
 * ## Erivânio
 1. Instalei o Teams MIcrosoft para reunião com Interlegis
