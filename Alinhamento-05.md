@@ -6,7 +6,8 @@
 
 
 * ## João Paulo
-1. 
+1. Ajudei os outros desenvolvedores no ReactJS
+2. Refatorei o código para solucionar os warnings.
 
 * ## Erivânio
 1. Revisei um pull request do Thiago na api do wikilegis
