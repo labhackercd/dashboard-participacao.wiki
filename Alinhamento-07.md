@@ -21,7 +21,7 @@
 
 * ## Thiago
 1. Realizei estudo da biblioteca do devextreme-reactive
-2. Reuni com o João para resolver um bug relacionaod a renderização dos gráficos
+2. Reuni com o João para resolver um bug relacionado a renderização dos gráficos
 3. Construi o relatório solicitado pelo Walter para entregar a SEMID 
 4. Preenchi o relatório de alinhamento do desenvolvimento do dia 26/03/2020
 5. Preenchi a ata de reunião do dia 26/03/2020
