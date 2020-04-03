@@ -12,7 +12,7 @@
 4. Substituir dados dos usuários para proteger os dados.
 
 * ## Erivânio
-
+1. Implementei o componente para criar graficos do Analytics dinâmicamente, possibilitando a comparação entre períodos selecionados nas ferramentas.
 
 * ## Teogenes
 
