@@ -6,7 +6,10 @@
 
 
 * ## João Paulo
-1. 
+1. Refatorei paginas
+2. Preparei o ambiente para realização dos testes
+3. Realizei a transmissão dos testes para outros membros da equipe enquanto auxiliava o facilitador.
+4. Gravei os testes
 
 * ## Erivânio
 1. Subi um ambiente de testes
