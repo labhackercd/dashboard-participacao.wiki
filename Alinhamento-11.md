@@ -13,7 +13,9 @@
 5. Criei um arquivo de constantes e alterei as chamadas nos arquivos
 
 * ## Erivânio
-
+1. Comecei a implementar uma função para criar graficos do Analytics dinâmicamente, para efeito de comparação entre períodos selecionados.
+2. Revisei pull request do João Paulo de estilo do componente do Analytics.
+3. Incorporei os estilos aplicados pelo João Paulo no meu branch.
 
 * ## Teogenes
 
