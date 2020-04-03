@@ -6,7 +6,9 @@
 
 
 * ## João Paulo
-1. 
+1. Definição das tarefas semanais
+2. Auxiliei o erivânio
+3. Pesquisa de novas visualizações de dados.
 
 * ## Erivânio
 1. Definimos as tarefas da semana
