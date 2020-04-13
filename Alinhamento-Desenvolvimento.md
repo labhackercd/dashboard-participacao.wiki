@@ -23,3 +23,9 @@ As reuniões estão acontecendo às 9 horas todos os dias para que haja um alinh
   * [Alinhamento 11 - 01/04/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Alinhamento-11)
   * [Alinhamento 12 - 02/04/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Alinhamento-12)
   * [Alinhamento 13 - 03/04/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Alinhamento-13)
+
+**Semana 4**
+  * [Alinhamento 14 - 06/04/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Alinhamento-14)
+  * [Alinhamento 15 - 07/04/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Alinhamento-15)
+  * [Alinhamento 16 - 08/04/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Alinhamento-16)
+  * [Alinhamento 17 - 09/04/2020](https://github.com/labhackercd/dashboard-participacao/wiki/Alinhamento-17)
